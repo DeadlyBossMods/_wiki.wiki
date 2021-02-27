@@ -1,0 +1,98 @@
+Supporting DBM helps me continue to focus on DBM full time with unparalleled dedication while also enabling me to be a most available caregiver to mother. You can read more about me and my story on patreon or the "status update" thread on here to know about this journey, it's ups and it's downs, and commitment to provide high quality mods with your support. I could not do this without all of you.  
+  
+Continued support will always still needed to keep the ball rolling though. Despite last years huge surge, most of that surge is long gone and all eaten away by a mountain of medical costs. Many supported me when my health was in need and I'll always be greatful for those that supported me through that. However, the great majority of that support was for me (and not DBM) and very short term, from those who read my story. Now, I need people to continue support and believe in the work that I do, for the long haul. Lets keep making DBM together for years to come. Join the discord, sport your discord support rank and enter discussion with myself and other members of this great and large DBM community in both public and private supporters channels. :)  
+  
+Here is a break down of supporter benefits  
+  
+Uncommon (Patreon):   
+
+*   Access to Patron only feed on this site and a special "Uncommon" supporter color on DBM Discord server (Patreon Only)
+*   Access to Supporter only discord channel on DBM Discord, which may have additional DBM status updates and conversations.
+*   You gain the ability to embed links on DBM Discord Server.
+
+  
+Rare (Patreon):   
+
+*   Includes benefits of uncommon rank, but with "Rare" supporter color on DBM Discord server
+*   In addition, if you are a Discord Nitro user, you can use cross server emoji on DBM Discord.
+
+  
+Rare Titanforge (Patreon)/ Twitch Subscriber (Tier 1+):   
+
+*   Includes benefits of previous ranks
+*   In addition, you can also embed files/images in Discord (great for the gifs/memes channel)
+*   Access to twitch emotes, including access to them on any discord server. (Twitch only)
+
+  
+Epic (Patreon)/ Twitch Subscriber (Tier 2+):   
+
+*   Includes benefits of previous ranks, but with "Epic" supporter color on DBM Discord server
+*   In addition, if you're a twitch streamer, your stream will be advertised by bumping you to top of the Discord user list with LIVE role any time you're live.
+
+  
+Legendary (Patreon)/ Twitch Subscriber (Tier 3+):   
+
+*   Includes benefits of previous ranks, but with "Legendary" supporter color on DBM Discord server
+
+  
+Artifact (Patreon)  
+
+*   Includes benefits of previous ranks, but with "Artifact" supporter color on DBM Discord server
+*   In addition, you will also gain contributor rank in discord and have access to and be able to take part in behind the scenes development conversations and your opinion in this conversaitons will matter strongly.
+
+## What are differences between supporting on Patreon and supporting on Twitch?  
+Patreon Pros:  
+
+*   Patreon only takes between 5-10% for their fees, giving most of your support to creators.
+*   Patreon gives access to more support options. You can give as little or as much as you want using more tier options or the custom option to plug in your own support amount. If you want to give 3.54 for some reason, you can.
+*   Patreon has clear and defined goals that let users know where DBMs support stands
+*   Patreon has better discord integration that allows PER tier discord roles. This allows incrementally better rewards the higher the users sub tier.
+
+Patreon Cons:
+*   Not everyone likes Patreon, or wants to create a new account for it.
+*   Patreon is blocked in some countries (like China)
+*   User has no control at all over billing date. It's always 1st of month, period. If you don't have funds on 1st Patreon will keep retrying throughout month, but people don't like this lack of control.
+
+
+Twitch Pros:
+*   Twitch gives access to Twitch only features (like emotes).
+*   Twitch integrates directly with Twitch client/curseforge, the number 1 platform for Addon distribution. This means you probably already have an account. The sub button will literally appear on addon page on client.
+*   If you have Amazon prime, you are provided with a free once a month sub at NO ADDITIONAL COST to you. If you aren't using your free sub for another author or streamer, you can use it on DBM and not let it go to waste. Caveat, it doesn't auto renew, so you have to use it manually once a month.
+*   Twitch lets you control when you are billed. If you sub on 5th, you are billed every month on 5th.
+*   Users who don't have access to Patreon do to country blocks can offer their support via Twitch
+
+Twitch Cons
+*   Twitch takes about 50% of your support amount for their fees (ouch). A lot less of your support actually reaches the creator.
+*   Twitch has less financial options. You can only do subs for 5, 10, or 25, period. This Means no less than 5 dollar options or greater than 25 options and far less options in between as well.
+
+  
+## Why are you suddenly offering Twitch options?
+*   To be honest, this is always something I thought would be pretty cool, it just wasn't something Twitch supported for addon authors, until now. Twitch just started offering this as an experiment on their side.
+*   It's good for users to have more options. Especially users who do not have access to Patreon
+
+  
+## Which should I use?
+*   As a creator, I'm biased to say Patreon has far lower "man in the middle" fees than twitch. If you can use Patreon, this is ideal way to give support. If you're already a Patreon supporter, #nochanges
+*   However, I also fully recognize many avoid Patreon for various reasons and Twitch gives an alternative option to those who do not want to (or can not) use Patreon and has great potential to bring in new support.
+*   I also recognize that some current Patreon supporters likely will prefer twitch and might move their sub over to it, which will likely have a fairly negative financial impact to addon authors initially, but will hopefully balance out by the new users that are brought in.
+
+  
+## What about Discord integration?
+
+*   Patreon integration supports custom role assignments to every single sub tier level. As such, Patreon users receive additional perks at higher tiers that Twitch users sadly do not get access to.
+*   Twitch integration seems to only offer syncing of subs to a single role, regardless of sub tier. This means tier 3 2 and 1 subs all go to a single "Twitch Subscriber" role. As such, it makes it difficult to offer additional perks (on discord) for tier 2 and 3.
+*   While I wanted to match Tier 1 2 and 3 Twitch subs to existing 5 dollar, 10 dollar and 25 dollar patreon tiers, it's simply not possible at this time. As such, all twitch subs are matched to the 5 dollar Titanforged Rare tier and benefits. If the Twitch integration improves in future, I'll grant access to the "Epic" and "Legendary" tiers to tier 2 and tier 3 Twitch subs. Twitch does gain access to cross server access to DBMs twitch emoji's though.
+*   All the tiers are broken down above that explain what is unlocked as a Patreon sub or as a Twitch sub.
+
+### Support on Patreon
+[https://www.patreon.com/deadlybossmods](https://www.patreon.com/deadlybossmods) (click "become a patron)  
+  
+### Support on Twitch
+[https://www.twitch.tv/mysticalos/](https://www.twitch.tv/mysticalos/) (click subscribe at top)  
+  
+### Support through Paypal
+This is a 3rd option if you don't really like "man in the middle" where you can either support a single time or even setup recurring through Paypal. However, this method has zero benefits as there is no way to really setup any kind of automation for it.  
+[https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&cn=Add+special+instructions+to+the+addon+author()&business=mysticalos%40icloud.com&bn=PP-DonationsBF:btn\_donateCC\_LG.gif:NonHosted&cancel\_return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&lc=US&item\_name=Deadly+Boss+Mods+(DBM)+(from+curseforge.com)&cmd=\_donations&rm=1&no\_shipping=1&currency\_code=USD](https://www.paypal.com/cgi-bin/webscr?return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&cn=Add+special+instructions+to+the+addon+author()&business=mysticalos%40icloud.com&bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted&cancel_return=https://wow.curseforge.com/projects/deadly-boss-mods?gameCategorySlug=addons&projectID=3358&lc=US&item_name=Deadly+Boss+Mods+(DBM)+(from+curseforge.com)&cmd=_donations&rm=1&no_shipping=1&currency_code=USD)  
+  
+### Support through Amazon
+From time to time I might put work related stuff on personal wishlist. Mind you I don't expect anyone to get anything off this list, especially stuff not work related, but it's an option if none of above seem appealing. [https://www.amazon.com/hz/wishlist/ls/3 ... \_=wl\_share](https://www.amazon.com/hz/wishlist/ls/3NIZHZRIFHUZW?ref_=wl_share)
